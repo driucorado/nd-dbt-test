@@ -1,0 +1,4 @@
+# dbt_project.yml
+name: nd_dbt_test1
+dbt-cloud:
+    project-id: 70471823500320
